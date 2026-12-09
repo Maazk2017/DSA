@@ -11,12 +11,12 @@
       "RelativeMoniker": "D:0:0:{887DA232-F1D0-2EE1-8F72-528200C69F16}|Linked List Basics.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{887DA232-F1D0-2EE1-8F72-528200C69F16}|Linked List Basics.csproj|c:\\users\\hp\\downloads\\dsa\\linked list\\linked list intro\\displaylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{887DA232-F1D0-2EE1-8F72-528200C69F16}|Linked List Basics.csproj|solutionrelative:displaylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{887DA232-F1D0-2EE1-8F72-528200C69F16}|Linked List Basics.csproj|c:\\users\\hp\\downloads\\dsa\\linked list\\linked list intro\\doublylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{887DA232-F1D0-2EE1-8F72-528200C69F16}|Linked List Basics.csproj|solutionrelative:doublylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{887DA232-F1D0-2EE1-8F72-528200C69F16}|Linked List Basics.csproj|c:\\users\\hp\\downloads\\dsa\\linked list\\linked list intro\\getlinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{887DA232-F1D0-2EE1-8F72-528200C69F16}|Linked List Basics.csproj|solutionrelative:getlinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{887DA232-F1D0-2EE1-8F72-528200C69F16}|Linked List Basics.csproj|c:\\users\\hp\\downloads\\dsa\\linked list\\linked list intro\\displaylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{887DA232-F1D0-2EE1-8F72-528200C69F16}|Linked List Basics.csproj|solutionrelative:displaylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,8 +26,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DoublyLinkedList.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\DSA\\Linked List\\Linked List Intro\\DoublyLinkedList.cs",
+              "RelativeDocumentMoniker": "DoublyLinkedList.cs",
+              "ToolTip": "C:\\Users\\Hp\\Downloads\\DSA\\Linked List\\Linked List Intro\\DoublyLinkedList.cs",
+              "RelativeToolTip": "DoublyLinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:56:43.73Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -36,7 +49,7 @@
               "RelativeDocumentMoniker": "LinkedListDataStructure.cs",
               "ToolTip": "C:\\Users\\Hp\\Downloads\\DSA\\Linked List\\Linked List Intro\\LinkedListDataStructure.cs",
               "RelativeToolTip": "LinkedListDataStructure.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAHcAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-22T09:51:25.693Z",
               "EditorCaption": ""
@@ -44,18 +57,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "GetLinkedList.cs",
-              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\DSA\\Linked List\\Linked List Intro\\GetLinkedList.cs",
-              "RelativeDocumentMoniker": "GetLinkedList.cs",
-              "ToolTip": "C:\\Users\\Hp\\Downloads\\DSA\\Linked List\\Linked List Intro\\GetLinkedList.cs",
-              "RelativeToolTip": "GetLinkedList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T09:38:49.012Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "DisplayLinkedList.cs",
               "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\DSA\\Linked List\\Linked List Intro\\DisplayLinkedList.cs",
               "RelativeDocumentMoniker": "DisplayLinkedList.cs",
@@ -73,7 +74,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Hp\\Downloads\\DSA\\Linked List\\Linked List Intro\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowDAAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-21T22:04:12.952Z",
               "EditorCaption": ""

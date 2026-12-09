@@ -1,0 +1,17 @@
+C:\Users\Hp\Downloads\DSA\Stack Basics\bin\Debug\net10.0\Stack Basics.exe
+C:\Users\Hp\Downloads\DSA\Stack Basics\bin\Debug\net10.0\Stack Basics.deps.json
+C:\Users\Hp\Downloads\DSA\Stack Basics\bin\Debug\net10.0\Stack Basics.runtimeconfig.json
+C:\Users\Hp\Downloads\DSA\Stack Basics\bin\Debug\net10.0\Stack Basics.runtimeconfig.dev.json
+C:\Users\Hp\Downloads\DSA\Stack Basics\bin\Debug\net10.0\Stack Basics.dll
+C:\Users\Hp\Downloads\DSA\Stack Basics\bin\Debug\net10.0\Stack Basics.pdb
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\Stack Basics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\Stack Basics.AssemblyInfoInputs.cache
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\Stack Basics.AssemblyInfo.cs
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\Stack Basics.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\Stack Basics.sourcelink.json
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\Stack Basics.dll
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\refint\Stack Basics.dll
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\Stack Basics.pdb
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\Stack Basics.genruntimeconfig.cache
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\ref\Stack Basics.dll
+C:\Users\Hp\Downloads\DSA\Stack Basics\obj\Debug\net10.0\Stack Ba.FCBA8393.Up2Date

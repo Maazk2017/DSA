@@ -117,7 +117,7 @@ namespace Linked_List_Basics
             size++;
         }
 
-        public void deleteAtIdx(int idx)
+        public void deleteAtIdx(int idx)  
         {
             if (idx < 0 || idx >= size)
             {

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hp\\Downloads\\DSA\\Stack Basics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1147A0D-E9D7-2E38-550E-432B9E464624}|Stack Basics.csproj|c:\\users\\hp\\downloads\\dsa\\stack basics\\stackbylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1147A0D-E9D7-2E38-550E-432B9E464624}|Stack Basics.csproj|solutionrelative:stackbylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1147A0D-E9D7-2E38-550E-432B9E464624}|Stack Basics.csproj|c:\\users\\hp\\downloads\\dsa\\stack basics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1147A0D-E9D7-2E38-550E-432B9E464624}|Stack Basics.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1147A0D-E9D7-2E38-550E-432B9E464624}|Stack Basics.csproj|c:\\users\\hp\\downloads\\dsa\\stack basics\\basicsstlofstacks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1147A0D-E9D7-2E38-550E-432B9E464624}|Stack Basics.csproj|solutionrelative:basicsstlofstacks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StackByLinkedList.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\DSA\\Stack Basics\\StackByLinkedList.cs",
+              "RelativeDocumentMoniker": "StackByLinkedList.cs",
+              "ToolTip": "C:\\Users\\Hp\\Downloads\\DSA\\Stack Basics\\StackByLinkedList.cs",
+              "RelativeToolTip": "StackByLinkedList.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwBcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T10:58:17.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasicsSTLOfStacks.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\DSA\\Stack Basics\\BasicsSTLOfStacks.cs",
+              "RelativeDocumentMoniker": "BasicsSTLOfStacks.cs",
+              "ToolTip": "C:\\Users\\Hp\\Downloads\\DSA\\Stack Basics\\BasicsSTLOfStacks.cs",
+              "RelativeToolTip": "BasicsSTLOfStacks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T02:45:25.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\DSA\\Stack Basics\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Hp\\Downloads\\DSA\\Stack Basics\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAqwHcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T02:38:22.648Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -48,6 +48,10 @@
             l1.insert(2, 15);
             Console.WriteLine(" ");
             l1.display();
+
+
+            // Doubly linked list
+
         }
     }
 }
